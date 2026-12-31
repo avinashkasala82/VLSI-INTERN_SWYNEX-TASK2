@@ -1,0 +1,8 @@
+
+field_name,data_type,description,possible_values
+case_id,String,Unique test case identifier,T01 to T16
+reset,1-bit Boolean,Reset control input,0 or 1
+enable,1-bit Boolean,Enable control input,0 or 1
+input_a,1-bit Boolean,First input signal,0 or 1
+input_b,1-bit Boolean,Second input signal,0 or 1
+expected_output,1-bit Boolean,Expected controller output,0 or 1
