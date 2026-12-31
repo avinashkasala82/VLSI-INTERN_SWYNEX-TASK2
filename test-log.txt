@@ -1,0 +1,70 @@
+VLSI DESIGN INTERNSHIP
+PROJECT: DIGITAL CONTROLLER DESIGN AND VERIFICATION
+
+1. PROJECT DETAILS
+------------------
+Project Name: Digital Controller
+Language: Verilog HDL
+Design File: digital_controller.v
+Testbench File: tb_digital_controller.v
+Validation File: Validation-results.csv
+
+2. OBJECTIVE
+------------
+To verify the functionality of the digital controller
+using different combinations of input signals.
+
+3. LOGIC FUNCTION
+-----------------
+Y = (~reset) & enable & input_a & input_b
+
+4. TEST EXECUTION
+-----------------
+Total Test Cases: 16
+Test Cases: TC1 to TC16
+
+TC1  : Expected Output = 0
+TC2  : Expected Output = 0
+TC3  : Expected Output = 0
+TC4  : Expected Output = 0
+TC5  : Expected Output = 0
+TC6  : Expected Output = 0
+TC7  : Expected Output = 0
+TC8  : Expected Output = 1
+TC9  : Expected Output = 0
+TC10 : Expected Output = 0
+TC11 : Expected Output = 0
+TC12 : Expected Output = 0
+TC13 : Expected Output = 0
+TC14 : Expected Output = 0
+TC15 : Expected Output = 0
+TC16 : Expected Output = 0
+
+5. EXPECTED RESULT
+------------------
+The output should become HIGH only when:
+reset = 0
+enable = 1
+input_a = 1
+input_b = 1
+
+For all other input combinations,
+the output should remain LOW.
+
+6. VALIDATION
+-------------
+All 16 input combinations are included
+in the validation test plan.
+
+Actual simulation results must be recorded
+after executing the Verilog testbench.
+
+7. CONCLUSION
+-------------
+The digital controller is designed to perform
+the required logical operation.
+
+The testbench is used to verify the output
+for all 16 input combinations.
+
+END OF TEST LOG
