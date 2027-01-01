@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,status,evidence,remarks
+T01,0,0,0,0,0,,,,Normal test case
+T02,0,0,0,1,0,,,,Normal test case
+T03,0,0,1,0,0,,,,Normal test case
+T04,0,0,1,1,0,,,,Normal test case
+T05,0,1,0,0,0,,,,Normal test case
+T06,0,1,0,1,0,,,,Normal test case
+T07,0,1,1,0,0,,,,Normal test case
+T08,0,1,1,1,1,,,,Output should be HIGH
+T09,1,0,0,0,0,,,,Reset active
+T10,1,0,0,1,0,,,,Reset active
+T11,1,0,1,0,0,,,,Reset active
+T12,1,0,1,1,0,,,,Reset active
+T13,1,1,0,0,0,,,,Reset active
+T14,1,1,0,1,0,,,,Reset active
+T15,1,1,1,0,0,,,,Reset active
+T16,1,1,1,1,0,,,,Reset active
